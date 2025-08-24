@@ -41,8 +41,7 @@ model.train(
     epochs=50,
     imgsz=640,
     batch=16,
-    name="ccpd_plate_detection",
-    device=0  # Using GPU
+    name="ccpd_plate_detection"
 )
 ```
 
